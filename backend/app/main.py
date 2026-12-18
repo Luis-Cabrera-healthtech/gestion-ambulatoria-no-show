@@ -69,7 +69,7 @@ _extra_origins = [
 ]
 _origin_regex = os.getenv(
     "CORS_ORIGIN_REGEX",
-    r"^https://([a-zA-Z0-9-]+\.vercel\.app|([a-zA-Z0-9-]+\.)?idiag\.cl)$",
+    r"^https://[a-zA-Z0-9-]+\.vercel\.app$",
 )
 
 app.add_middleware(
