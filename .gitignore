@@ -1,0 +1,28 @@
+# Node / Frontend
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+
+# Python / Backend
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# AI / Local agents
+.agents/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
